@@ -1,0 +1,25 @@
+/* Tạo dải màu gradient chuyển sắc xanh đậm - tím thời thượng cho Banner trên cùng giống thiết kế */
+.main-banner {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6a11cb 100%);
+}
+
+
+.text-justify {
+    text-align: justify;
+}
+
+
+.border-top {
+    border-top-width: 5px !important;
+}
+
+
+.card {
+    transition: all 0.2s ease-in-out;
+}
+
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.08)!important;
+}
